@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KeyCraft — Premium Custom Keychains</title>
+    <meta name="description"
+        content="Discover handcrafted premium keychains — personalized gifts, luxury metals, enamel art & more. Free shipping on orders over $35." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════ CURSOR FOLLOWER ═══════════════════════ -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ═══════════════════════ NAV ═══════════════════════ -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-gem">◆</span>
+                <span>KeyCraft</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#featured" class="nav-link">Shop</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#story" class="nav-link">Our Story</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-search-btn" id="searchBtn" aria-label="Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                </button>
+                <button class="cart-btn" id="cartBtn" aria-label="Open Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-parallax-bg" id="heroBg"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content" data-scroll-reveal>
+            <span class="hero-eyebrow">✦ Handcrafted with Love</span>
+            <h1 class="hero-title">
+                Keys to Your<br />
+                <em class="hero-italic">Unique</em> Style
+            </h1>
+            <p class="hero-desc">Premium keychains crafted for those who carry stories. Each piece tells yours.</p>
+            <div class="hero-cta-group">
+                <a href="#featured" class="btn btn-primary">
+                    <span>Explore Collection</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#story" class="btn btn-ghost">Our Story</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat"><strong id="counterProducts">0</strong><span>Products</span></div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat"><strong id="counterOrders">0</strong><span>Orders</span></div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat"><strong id="counterRating">0</strong><span>⭐ Rating</span></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-img-wrapper" id="heroImgWrapper">
+                <img src="images/hero.png" alt="Premium Keychains Collection" class="hero-img" loading="eager" />
+                <div class="hero-img-glow"></div>
+                <div class="floating-badge badge-1">
+                    <span class="badge-icon">🔑</span>
+                    <div><strong>New Drop</strong><small>Summer 2026</small></div>
+                </div>
+                <div class="floating-badge badge-2">
+                    <span class="badge-icon">🚚</span>
+                    <div><strong>Free Ship</strong><small>Over $35</small></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ MARQUEE ═══════════════════════ -->
+    <div class="marquee-section">
+        <div class="marquee-track" id="marqueeTrack">
+            <span>◆ Monogram Keychains</span>
+            <span>◆ Leather Crafts</span>
+            <span>◆ Crystal Collection</span>
+            <span>◆ Enamel Art</span>
+            <span>◆ Geometric Series</span>
+            <span>◆ Custom Orders</span>
+            <span>◆ Gift Bundles</span>
+            <span>◆ Monogram Keychains</span>
+            <span>◆ Leather Crafts</span>
+            <span>◆ Crystal Collection</span>
+            <span>◆ Enamel Art</span>
+            <span>◆ Geometric Series</span>
+            <span>◆ Custom Orders</span>
+            <span>◆ Gift Bundles</span>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ FEATURED PRODUCTS ═══════════════════════ -->
+    <section class="section" id="featured">
+        <div class="section-inner">
+            <div class="section-header" data-reveal>
+                <span class="section-eyebrow">Our Collection</span>
+                <h2 class="section-title">Bestsellers</h2>
+                <p class="section-sub">Each piece is crafted with precision and personality — find the one that speaks
+                    to you.</p>
+            </div>
+
+            <div class="filter-bar" data-reveal>
+                <button class="filter-chip active" data-filter="all" onclick="filterProducts('all', this)">All</button>
+                <button class="filter-chip" data-filter="metal" onclick="filterProducts('metal', this)">Metal</button>
+                <button class="filter-chip" data-filter="leather"
+                    onclick="filterProducts('leather', this)">Leather</button>
+                <button class="filter-chip" data-filter="enamel"
+                    onclick="filterProducts('enamel', this)">Enamel</button>
+                <button class="filter-chip" data-filter="crystal"
+                    onclick="filterProducts('crystal', this)">Crystal</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ STORY PARALLAX ═══════════════════════ -->
+    <section class="story-section" id="story">
+        <div class="story-parallax-layer" id="storyParallax"></div>
+        <div class="story-content" data-reveal>
+            <span class="section-eyebrow" style="color:#f6c90e">Our Story</span>
+            <h2 class="story-title">Born from a<br /><em>Passion for Craft</em></h2>
+            <p class="story-desc">KeyCraft started in a small studio in 2019. Every keychain we make starts with a
+                simple belief — the things you carry every day should feel special. We source ethically, craft
+                carefully, and ship with love.</p>
+            <div class="story-pillars">
+                <div class="pillar">
+                    <span class="pillar-icon">♻️</span>
+                    <strong>Sustainable</strong>
+                    <small>Eco materials</small>
+                </div>
+                <div class="pillar">
+                    <span class="pillar-icon">🤝</span>
+                    <strong>Handmade</strong>
+                    <small>Each piece unique</small>
+                </div>
+                <div class="pillar">
+                    <span class="pillar-icon">💌</span>
+                    <strong>Gift Ready</strong>
+                    <small>Box included</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ CATEGORIES ═══════════════════════ -->
+    <section class="section" id="categories">
+        <div class="section-inner">
+            <div class="section-header" data-reveal>
+                <span class="section-eyebrow">Browse By Style</span>
+                <h2 class="section-title">Categories</h2>
+            </div>
+            <div class="categories-grid" data-reveal>
+                <div class="cat-card cat-card--large" style="--cat-color:#7c6ee6">
+                    <div class="cat-bg" style="background:linear-gradient(135deg,#1a1040,#4a3b8c)"></div>
+                    <img src="images/monogram.png" alt="Monogram" class="cat-img" />
+                    <div class="cat-info">
+                        <h3>Monogram</h3>
+                        <span>24 items →</span>
+                    </div>
+                </div>
+                <div class="cat-card" style="--cat-color:#e67e6e">
+                    <div class="cat-bg" style="background:linear-gradient(135deg,#3d1a10,#8c3b32)"></div>
+                    <img src="images/leather.png" alt="Leather" class="cat-img" />
+                    <div class="cat-info">
+                        <h3>Leather</h3>
+                        <span>16 items →</span>
+                    </div>
+                </div>
+                <div class="cat-card" style="--cat-color:#6ed4e6">
+                    <div class="cat-bg" style="background:linear-gradient(135deg,#0f2d3d,#1a6b8c)"></div>
+                    <img src="images/crystal.png" alt="Crystal" class="cat-img" />
+                    <div class="cat-info">
+                        <h3>Crystal</h3>
+                        <span>12 items →</span>
+                    </div>
+                </div>
+                <div class="cat-card" style="--cat-color:#6ee67c">
+                    <div class="cat-bg" style="background:linear-gradient(135deg,#0f3d1a,#2a8c3b)"></div>
+                    <img src="images/enamel.png" alt="Enamel" class="cat-img" />
+                    <div class="cat-info">
+                        <h3>Enamel Art</h3>
+                        <span>18 items →</span>
+                    </div>
+                </div>
+                <div class="cat-card" style="--cat-color:#e6c46e">
+                    <div class="cat-bg" style="background:linear-gradient(135deg,#3d2d0f,#8c6a1a)"></div>
+                    <img src="images/geometric.png" alt="Geometric" class="cat-img" />
+                    <div class="cat-info">
+                        <h3>Geometric</h3>
+                        <span>10 items →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ SCROLL STORY / FEATURES ═══════════════════════ -->
+    <section class="scroll-story" id="scrollStory">
+        <div class="scroll-story-inner">
+            <div class="scroll-story-sticky">
+                <div class="ss-text-panel" id="ssPanel">
+                    <div class="ss-step active" data-step="0">
+                        <span class="ss-number">01</span>
+                        <h3>Choose Your Style</h3>
+                        <p>Browse over 60+ unique designs — from minimalist metals to vibrant enamel art pieces.</p>
+                    </div>
+                    <div class="ss-step" data-step="1">
+                        <span class="ss-number">02</span>
+                        <h3>Personalize It</h3>
+                        <p>Add your name, initials, or a special date. Make it truly one-of-a-kind.</p>
+                    </div>
+                    <div class="ss-step" data-step="2">
+                        <span class="ss-number">03</span>
+                        <h3>Crafted with Care</h3>
+                        <p>Every order is handcrafted by our artisans and quality-checked before shipping.</p>
+                    </div>
+                    <div class="ss-step" data-step="3">
+                        <span class="ss-number">04</span>
+                        <h3>Delivered to You</h3>
+                        <p>Arrives in a beautiful gift box, ready to give or keep. Free shipping over $35.</p>
+                    </div>
+                </div>
+                <div class="ss-visual-panel" id="ssVisual">
+                    <div class="ss-icon-wrapper">
+                        <div class="ss-orb" id="ssOrb">
+                            <span class="ss-orb-icon" id="ssOrbIcon">🔎</span>
+                        </div>
+                        <div class="progress-dots" id="progressDots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Spacer triggers -->
+            <div class="ss-spacer" data-step="0"></div>
+            <div class="ss-spacer" data-step="1"></div>
+            <div class="ss-spacer" data-step="2"></div>
+            <div class="ss-spacer" data-step="3"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ TESTIMONIALS ═══════════════════════ -->
+    <section class="section" id="testimonials">
+        <div class="section-inner">
+            <div class="section-header" data-reveal>
+                <span class="section-eyebrow">Customer Love</span>
+                <h2 class="section-title">What They Say</h2>
+            </div>
+            <div class="testimonials-grid" data-reveal>
+                <div class="testi-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The monogram keychain I ordered for my daughter's birthday was absolutely stunning. She cried
+                        when she opened it!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#7c6ee6,#a78bfa)">S</div>
+                        <div><strong>Sarah M.</strong><small>Verified Buyer</small></div>
+                    </div>
+                </div>
+                <div class="testi-card testi-card--featured">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"I've purchased 4 keychains now. The quality is unreal for the price. Leather is thick, hardware
+                        is solid, and the packaging is premium."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#f59e0b,#fde68a)">J</div>
+                        <div><strong>Jake R.</strong><small>VIP Member</small></div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Ordered the crystal heart keychain. It catches the light beautifully. Ships fast and the gift
+                        box is gorgeous!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#30d982,#6ee6b4)">M</div>
+                        <div><strong>Mia K.</strong><small>Verified Buyer</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ NEWSLETTER ═══════════════════════ -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="newsletter-inner" data-reveal>
+            <span class="section-eyebrow">Stay in the Loop</span>
+            <h2>Get 15% Off Your<br />First Order</h2>
+            <p>Join 20,000+ keychain lovers. New drops, exclusive deals, care tips — every week.</p>
+            <form class="newsletter-form" id="newsletterForm" onsubmit="return handleNewsletter(event)">
+                <input type="email" id="emailInput" class="newsletter-input" placeholder="Your email address"
+                    required />
+                <button type="submit" class="btn btn-primary">Subscribe ✦</button>
+            </form>
+            <p class="newsletter-fine">No spam, ever. Unsubscribe anytime.</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="nav-logo" style="font-size:1.3rem;margin-bottom:1rem"><span class="logo-gem">◆</span>
+                    KeyCraft</div>
+                <p>Premium keychains. Crafted with love, delivered with care.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram" class="social-link">📸</a>
+                    <a href="#" aria-label="Twitter" class="social-link">🐦</a>
+                    <a href="#" aria-label="Pinterest" class="social-link">📌</a>
+                    <a href="#" aria-label="TikTok" class="social-link">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="#">All Keychains</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Best Sellers</a>
+                <a href="#">Gift Sets</a>
+                <a href="#">Custom Orders</a>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">Track Order</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Blog</a>
+                <a href="#">Careers</a>
+                <a href="#">Press</a>
+                <a href="#">Sustainability</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 KeyCraft. All rights reserved.</p>
+            <div class="footer-payment">
+                <span>💳 Visa</span><span>💳 Mastercard</span><span>🅿️ PayPal</span><span>🍎 Apple Pay</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════ CART SIDEBAR ═══════════════════════ -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+    <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping Cart">
+        <div class="cart-header">
+            <h2>Your Cart 🛍️</h2>
+            <button class="cart-close-btn" id="cartCloseBtn" onclick="closeCart()" aria-label="Close cart">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty" id="cartEmpty">
+            <div class="cart-empty-icon">🛒</div>
+            <p>Your cart is empty</p>
+            <small>Add some beautiful keychains!</small>
+            <button class="btn btn-primary" style="margin-top:1.5rem;width:100%" onclick="closeCart()">Browse
+                Products</button>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-subtotal">
+                <div class="subtotal-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+                <div class="subtotal-row subtotal-shipping"><span>Shipping</span><span id="cartShipping">Calculated at
+                        checkout</span></div>
+                <div class="subtotal-divider"></div>
+                <div class="subtotal-row subtotal-total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+            </div>
+            <button class="btn btn-primary checkout-btn" onclick="handleCheckout()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" />
+                </svg>
+                <span>Checkout</span>
+            </button>
+            <p class="cart-secure">🔒 Secure checkout · Free returns</p>
+        </div>
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-inner">
+            <input type="text" id="searchInput" class="search-modal-input" placeholder="Search keychains..."
+                oninput="handleSearch(this.value)" />
+            <button onclick="closeSearch()" class="search-close">✕</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
